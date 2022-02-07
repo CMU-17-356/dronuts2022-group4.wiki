@@ -1,6 +1,7 @@
 ## ODM
 
-`// Donut
+```
+// Donut
 {
   "id": Number,
   "price": Number,
@@ -38,4 +39,5 @@
   "id": Number,
   "order_id": Number,
   "donut_id": Number
-}`
+}
+```
