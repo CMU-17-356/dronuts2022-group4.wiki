@@ -1,1 +1,1 @@
-[MVP Documentation](MVP Documentation)
+[[MVP Documentation | MVP Documentation]]
