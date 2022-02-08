@@ -30,7 +30,7 @@
   "id": Number,
   "customer_id": Number,
   "address": String,
-  "completed": Boolean
+  "status": String
 }
 
 // Order Item
