@@ -29,7 +29,8 @@
 {
   "id": Number,
   "customer_id": Number,
-  "address": String
+  "address": String,
+  "completed": Boolean
 }
 
 // Order Item
