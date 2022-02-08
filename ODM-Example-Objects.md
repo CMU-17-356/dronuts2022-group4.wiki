@@ -29,7 +29,8 @@
 {
   "id": 0,
   "customer_id": 0,
-  "address": "5000 Forbes Ave"
+  "address": "5000 Forbes Ave",
+  "status": "completed"
 }
 
 // Order Item
