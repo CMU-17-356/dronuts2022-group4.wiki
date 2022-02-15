@@ -2,8 +2,8 @@
 // Donut
 {
   "id": Number,
-  "price": Number,
   "name": String,
+  "price": Number,
   "desc": String,
   "img_url": String,
   "nutrition_info": [String]
@@ -15,6 +15,7 @@
   "first_name": String,
   "last_name": String,
   "phone_number": String
+  "email": String
 }
 
 // Drone
@@ -28,15 +29,11 @@
 // Order
 {
   "id": Number,
-  "customer_id": Number,
+  "customer": Schema.Types.ObjectId,
   "address": String,
-  "status": String
+  "status": String,
+  "purchase_date": Date,
+  "items": [Schema.Types.ObjectId]
 }
 
-// Order Item
-{
-  "id": Number,
-  "order_id": Number,
-  "donut_id": Number
-}
 ```
