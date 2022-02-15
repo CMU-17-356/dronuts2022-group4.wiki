@@ -2,9 +2,9 @@
 // Donut
 {
   "id": 0,
+  "name": "Chocolate Frosting Donut",
   "price": 3.0,
-  "name": "Blueberry",
-  "desc": "Blueberry lol",
+  "desc": "Regular donut with chocolate frosting",
   "img_url": "www.google.com",
   "nutrition_info": ["GF", "kosher"]
 }
@@ -15,6 +15,7 @@
   "first_name": "Dennis",
   "last_name": "Lo",
   "phone_number": "1234567890"
+  "email": "testemail@gmail.com"
 }
 
 // Drone
@@ -28,15 +29,12 @@
 // Order
 {
   "id": 0,
-  "customer_id": 0,
+  "customer": new ObjectId("620c0f6b3209801bc1c0edee"),
   "address": "5000 Forbes Ave",
   "status": "completed"
+  "purchase_date": new Date('2022-02-15')
+  "items": [new ObjectId("620c0f6b3209801bc1c0ee17"),
+            new ObjectId("620c0f6b3209801bc1c0ee18")]
 }
 
-// Order Item
-{
-  "id": 0,
-  "order_id": 0,
-  "donut_id": 0
-}
 ```
